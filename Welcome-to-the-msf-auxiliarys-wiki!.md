@@ -19,7 +19,7 @@ writen by me to be of assistence in post-exploitation common tasks.
     6º - msf post(NO-IP_privilege_escalation) > set [option(s)]
     7º - msf post(NO-IP_privilege_escalation) > exploit
 
-# metasploit database upload path
+# metasploit database upload path [KALI]
     /usr/share/metasploit-framework/modules/post/windows/[???]/[module_name].rb
     "edit each post-module and read the instructions"
 
