@@ -1,4 +1,4 @@
-
+<br />
 # Description
 this working directory contains diferent metasploit auxiliary modules
 writen by me to be of assistence in post-exploitation common tasks.
@@ -23,7 +23,7 @@ writen by me to be of assistence in post-exploitation common tasks.
     "edit each post-module and read the instructions"
 ---
 <br />
-# class constance error
+# class constant error
 ![metasploit class error](https://dl.dropboxusercontent.com/u/21426454/class-constante.png)
 
     This is common error ppl might encounter with. nothing wrong with module, The reason
