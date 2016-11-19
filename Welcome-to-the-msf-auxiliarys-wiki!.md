@@ -27,8 +27,9 @@
 ![metasploit class error](https://dl.dropboxusercontent.com/u/21426454/class-constante.png)
 
     This is the common error ppl might encounter with. nothing wrong with module.
-    The reason its because you are using an old version of metasploit, So replace the class name
-    to the default class name your MSF install is using (Current one is class MetasploitModule < Msf::Post)
+    The reason its because you are using an old version of metasploit, So replace
+    the class name to the default class name your MSF install is using...
+    ( Current one is: class MetasploitModule < Msf::Post )
 ---
 <br />
 # screenshots 
