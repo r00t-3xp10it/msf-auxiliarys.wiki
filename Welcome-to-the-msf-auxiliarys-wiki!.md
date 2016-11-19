@@ -26,9 +26,10 @@ writen by me to be of assistence in post-exploitation common tasks.
 # class constance error
 ![metasploit class error](https://dl.dropboxusercontent.com/u/21426454/class-constante.png)
 
-    This is common error ppl might encounter with. nothing wrong with module. The reason is mostly
-    might be using old version of metasploit. So replace the class name to the default class name
-    your MSF using(Current one is MetasploitModule) and it work right like it should be :)
+    This is common error ppl might encounter with. nothing wrong with module, The reason
+    is mostly might be using old version of metasploit. So replace the class name to the
+    default class name your MSF using(Current one is MetasploitModule) and it work right
+    like it should be :)
 ---
 <br />
 # screenshots 
