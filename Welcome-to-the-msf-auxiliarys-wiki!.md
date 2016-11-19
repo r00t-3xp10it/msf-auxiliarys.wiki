@@ -1,9 +1,8 @@
 <br />
 # Description
-    this working directory contains diferent metasploit auxiliary modules
+    This working directory contains diferent metasploit auxiliary modules
     writen by me to be of assistence in post-exploitation common tasks.
-
-    remenber that a 'post-exploitation' module requires a meterpreter
+    Remenber that a 'post-exploitation' module requires a meterpreter
     session open to be able to run (after a target gets exploited).
 
 # How to install
