@@ -3,13 +3,16 @@
     this working directory contains diferent metasploit auxiliary modules
     writen by me to be of assistence in post-exploitation common tasks.
 
-# Install
+    remenber that a 'post-exploitation' module requires a meterpreter
+    session open to be able to run (after a target gets exploited).
+
+# How to install
     1º - Download module from github
     2º - edit module to read the description,
     3º - port module to metasploit database
     4º - reload metasploit database (reload_all)
 
-# metasploit database upload path [KALI]
+# metasploit db upload path [KALI]
     /usr/share/metasploit-framework/modules/post/windows/[???]/[module_name].rb
     "edit each post-module and read the instructions"
 
@@ -32,7 +35,7 @@
     ( Current one is: class MetasploitModule < Msf::Post )
 ---
 <br />
-# screenshots 
+# Some Screenshots 
 ![wifi_dump.rb](https://dl.dropboxusercontent.com/u/21426454/info.png)
 
 ![wifi_dump.rb](https://dl.dropboxusercontent.com/u/21426454/dump_5344.jpg)
