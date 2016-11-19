@@ -21,12 +21,29 @@ writen by me to be of assistence in post-exploitation common tasks.
 # metasploit database upload path [KALI]
     /usr/share/metasploit-framework/modules/post/windows/[???]/[module_name].rb
     "edit each post-module and read the instructions"
+---
+<br />
+# class constance error
+![metasploit class error](https://dl.dropboxusercontent.com/u/21426454/class-constante.png)
 
+    This is common error ppl might encounter with. nothing wrong with module. The reason is mostly
+    might be using old version of metasploit. So replace the class name to the default class name
+    your MSF using(Current one is MetasploitModule) and it work right like it should be :)
+---
+<br />
 # screenshots 
-[wifi_dump.rb](https://www.dropbox.com/home/Public?preview=MSI3.jpg)
+![wifi_dump.rb](https://dl.dropboxusercontent.com/u/21426454/info.png)
 
-[wifi_dump.rb - dump.log](https://www.dropbox.com/home/Public?preview=dump_5544.jpg)
+![wifi_dump.rb](https://dl.dropboxusercontent.com/u/21426454/dump_5344.jpg)
 
-[bypass_macro_sandbox.rb](https://www.dropbox.com/home/Public?preview=nice1.jpg)
+![wifi_dump.rb - dump.log](https://dl.dropboxusercontent.com/u/21426454/dump_5544.jpg)
+
+![deploy_service_payload.rb](https://dl.dropboxusercontent.com/u/21426454/msf2.jpeg)
+
+![deploy_service_payload.rb](https://dl.dropboxusercontent.com/u/21426454/msf.jpeg)
+
+![bypass_macro_sandbox.rb](https://dl.dropboxusercontent.com/u/21426454/info%5Bmacro_bypass%5D.png)
+
+![bypass_macro_sandbox.rb](https://dl.dropboxusercontent.com/u/21426454/exploit_excel%5Bmacro_bypass%5D.png)
 
 _EOF
