@@ -40,7 +40,7 @@
     the class name to the default class name your MSF install is using...
     ( Current one is: class MetasploitModule < Msf::Post )
 
-# Final Notes
+# Bug Reports (issues)
 [If you are facing any bugs, please describe it here](https://github.com/r00t-3xp10it/msf-auxiliarys/issues)
 
 <br /><br />
