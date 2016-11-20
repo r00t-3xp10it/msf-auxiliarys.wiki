@@ -19,7 +19,7 @@
 
 # Metasploit db upload path (kali)
     /usr/share/metasploit-framework/modules/post/windows/[???]/[module_name].rb
-    "edit each post-module and read the instructions to learn more about module/vulnerability"
+    "edit each post-module and read the instructions to learn more about module"
 
 # Runing Post-Module
 > It all starts in 'backgrounding' current open session
