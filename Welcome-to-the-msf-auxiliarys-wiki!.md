@@ -5,13 +5,19 @@
     Remenber that a 'post-exploitation' module requires a meterpreter
     session open to be able to run (after a target gets exploited).
 
-# How to install
+# Limitations
+    1º - It only runs againts microsoft windows systems
+    2º - Its a post-exploitation module (only runs againts open sessions)
+    3º - It only runs in meterpreter sessions (does not run in shell sessions)
+    4º - Some of the modules need elevated privileges to run (nt authority/system)
+
+# How to install them
     1º - Download module from github
     2º - edit module to read the description,
     3º - port module to metasploit database
     4º - reload metasploit database (reload_all)
 
-# metasploit db upload path [KALI]
+# Metasploit db upload path (kali)
     /usr/share/metasploit-framework/modules/post/windows/[???]/[module_name].rb
     "edit each post-module and read the instructions"
 
@@ -23,8 +29,7 @@
     5º - msf post(NO-IP_service_backdoor) > show advanced options
     6º - msf post(NO-IP_service_backdoor) > set [option(s)]
     7º - msf post(NO-IP_service_backdoor) > exploit
----
-<br />
+
 # class constant error
 ![metasploit class error](https://dl.dropboxusercontent.com/u/21426454/class-constante.png)
 
@@ -32,8 +37,8 @@
     The reason its because you are using an old version of metasploit, So replace
     the class name to the default class name your MSF install is using...
     ( Current one is: class MetasploitModule < Msf::Post )
----
-<br />
+
+<br /><br />
 # Some Screenshots 
 ![wifi_dump.rb](https://dl.dropboxusercontent.com/u/21426454/info.png)
 
@@ -44,9 +49,5 @@
 ![deploy_service_payload.rb](https://dl.dropboxusercontent.com/u/21426454/msf2.jpeg)
 
 ![deploy_service_payload.rb](https://dl.dropboxusercontent.com/u/21426454/msf.jpeg)
-
-![bypass_macro_sandbox.rb](https://dl.dropboxusercontent.com/u/21426454/info%5Bmacro_bypass%5D.png)
-
-![bypass_macro_sandbox.rb](https://dl.dropboxusercontent.com/u/21426454/exploit_excel%5Bmacro_bypass%5D.png)
 
 _EOF
