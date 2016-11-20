@@ -40,6 +40,9 @@
     the class name to the default class name your MSF install is using...
     ( Current one is: class MetasploitModule < Msf::Post )
 
+# Final Notes
+[If you are facing any bugs, please describe it here](https://github.com/r00t-3xp10it/msf-auxiliarys/issues)
+
 <br /><br />
 # Some Screenshots 
 ![wifi_dump.rb](https://dl.dropboxusercontent.com/u/21426454/info.png)
@@ -51,8 +54,5 @@
 ![deploy_service_payload.rb](https://dl.dropboxusercontent.com/u/21426454/msf2.jpeg)
 
 ![deploy_service_payload.rb](https://dl.dropboxusercontent.com/u/21426454/msf.jpeg)
-
-# Final Notes
-[If you are facing any bugs, please describe it here](https://github.com/r00t-3xp10it/msf-auxiliarys/issues)
 
 _EOF
