@@ -52,4 +52,7 @@
 
 ![deploy_service_payload.rb](https://dl.dropboxusercontent.com/u/21426454/msf.jpeg)
 
+# Final Notes
+[If you are facing any bugs, please describe it here](https://github.com/r00t-3xp10it/msf-auxiliarys/issues)
+
 _EOF
