@@ -2,14 +2,13 @@
 # Description
     This working directory contains diferent metasploit auxiliary modules
     writen by me to be of assistence in post-exploitation common tasks.
-    Remenber that a 'post-exploitation' module requires a meterpreter
-    session open to be able to run (after a target gets exploited).
 
-# Limitations
+# Post-Module Limitations
     1º - It only runs againts microsoft windows systems
-    2º - Its a post-exploitation module (only runs againts open sessions)
+    2º - Its a post-exploitation module (it requires one open session)
     3º - It only runs in meterpreter sessions (does not run in shell sessions)
     4º - Some of the modules need elevated privileges to run (nt authority/system)
+         'Privileged'  => 'true' # requires elevated privileges to run
 
 # How to install them
     1º - Download module from github
@@ -21,7 +20,7 @@
     /usr/share/metasploit-framework/modules/post/windows/[???]/[module_name].rb
     "edit each post-module and read the instructions"
 
-# Runing
+# Runing Post-Module
     1º - meterpreter > background
     2º - msf exploit(handler) > use post/windows/escalate/NO-IP_service_backdoor
     3º - msf post(NO-IP_service_backdoor) > info
