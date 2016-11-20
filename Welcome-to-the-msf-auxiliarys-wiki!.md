@@ -15,12 +15,15 @@
     2º - edit module to read the description,
     3º - port module to metasploit database
     4º - reload metasploit database (reload_all)
+         'reload its only needed the first time we port the module'
 
 # Metasploit db upload path (kali)
     /usr/share/metasploit-framework/modules/post/windows/[???]/[module_name].rb
-    "edit each post-module and read the instructions"
+    "edit each post-module and read the instructions to learn more about module/vulnerability"
 
 # Runing Post-Module
+> It all starts in 'backgrounding' current open session
+
     1º - meterpreter > background
     2º - msf exploit(handler) > use post/windows/escalate/NO-IP_service_backdoor
     3º - msf post(NO-IP_service_backdoor) > info
