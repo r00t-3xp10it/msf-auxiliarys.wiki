@@ -14,7 +14,7 @@
     1º - Download module from github
     2º - edit module to read the description,
     3º - port module to metasploit database
-    4º - reload metasploit database (reload_all)
+    4º - reload metasploit database (msf > reload_all)
          'reload its only needed the first time we port the module'
 
 # reload metasploit database (optional)
