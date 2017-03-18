@@ -17,6 +17,12 @@
     4º - reload metasploit database (reload_all)
          'reload its only needed the first time we port the module'
 
+# reload metasploit database (optional)
+    1º - service postgresql start
+    2º - msfdb delete
+    3º - msfdb init
+    4º - msfconsole -x 'reload_all'
+
 # Metasploit db upload path (kali)
     /usr/share/metasploit-framework/modules/post/windows/[???]/[module_name].rb
     "edit each post-module and read the instructions to learn more about module"
