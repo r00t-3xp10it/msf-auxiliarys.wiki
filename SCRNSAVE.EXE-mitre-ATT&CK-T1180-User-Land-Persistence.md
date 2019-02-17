@@ -11,7 +11,7 @@ To achieve persistence the attacker can modify SCRNSAVE.EXE value in the registr
 
 <br /><br /><br /><br />
 
-#### STEP-BY-STEP
+#### STEP-BY-STEP (execute commands in terminal)
 
 - download metasploit post-module
 
@@ -142,7 +142,7 @@ To achieve persistence the attacker can modify SCRNSAVE.EXE value in the registr
 
 ## Special Thanks:
 
-- To my geek wife 'shantydamayanti' (testing/debugging module)
+- To my geek wife 'shanty damayanti' (testing/debugging module)
 
 <br />
 
