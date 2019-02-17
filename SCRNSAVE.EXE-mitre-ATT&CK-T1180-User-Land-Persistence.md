@@ -94,7 +94,7 @@ To achieve persistence the attacker can modify SCRNSAVE.EXE value in the registr
 
 <br />
 
-- run multi-handler again to recive the connection, when target system logsin again.
+- run multi-handler again to recive the connection, when target system logon again.
 
       msf5 post(windows/escalate/SCRNSAVE_T1180_persistence) > back
       msf5 > use exploit/multi/handler
