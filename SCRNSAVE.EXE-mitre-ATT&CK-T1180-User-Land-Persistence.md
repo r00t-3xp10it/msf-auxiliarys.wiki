@@ -36,7 +36,7 @@ To achieve persistence the attacker can modify SCRNSAVE.EXE value in the registr
 
       sudo msfdb reinit
 
-**WARNING: Do not enter username and password if asked** (metasploit will use default credentials)
+**WARNING: Do not enter username and password if asked** (msf will use default creds)
 
 <br />
   
