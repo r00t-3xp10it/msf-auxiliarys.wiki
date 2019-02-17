@@ -6,7 +6,7 @@
 
 <br />
   
-- copy module to metasploit databse
+- copy module to metasploit database
 
       path=$(locate modules/post/windows/escalate | grep -v '\doc' | grep -v '\documentation' | head -n 1)
       sudo cp SCRNSAVE_T1180_persistence.rb $path/SCRNSAVE_T1180_persistence.rb
@@ -113,5 +113,16 @@
 #### revert target registry to default values before the hack
 
 ![pic](http://i68.tinypic.com/2dtoyz9.jpg)
+
+<br /><br /><br /><br />
+
+## Referencies
+
+- [https://attack.mitre.org/techniques/T1180](https://attack.mitre.org/techniques/T1180/)
+- [https://github.com/r00t-3xp10it/msf-auxiliarys](https://github.com/r00t-3xp10it/msf-auxiliarys)
+- [https://ired.team/offensive-security/t1180-screensaver-hijack](https://ired.team/offensive-security/t1180-screensaver-hijack)
+- [https://www.howtogeek.com/225305/how-to-find-and-set-screen-savers-on-windows-10](https://www.howtogeek.com/225305/how-to-find-and-set-screen-savers-on-windows-10/)
+
+<br />
 
 ## Suspicious-Shell-Activity redteam @2019
