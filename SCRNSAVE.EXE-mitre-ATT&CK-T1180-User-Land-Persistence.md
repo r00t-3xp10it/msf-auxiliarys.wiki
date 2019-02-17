@@ -64,7 +64,7 @@ To achieve persistence the attacker can modify SCRNSAVE.EXE value in the registr
 
 <br /><br /><br /><br />
 
-#### TEST POST-MODULE
+#### TESTING POST-MODULE
 
 #### WARNING: We need to use allways double 'backslash' when setting windows paths.
 
