@@ -88,7 +88,7 @@
 
 <br />
 
-#### logon into target machine and wait 10 sec to trigger binary.exe
+#### logon into target machine and wait 10 sec for screensave trigger binary.exe
 
       My module should have 'persisted' binary.exe into screensave application
       that will execute the binary.exe everytime target gets 10 sec of inactivity ..
