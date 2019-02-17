@@ -1,11 +1,18 @@
 <br />
 
+**Exploit Title:** SCRNSAVE_T1180_persistence.rb<br />
+**Framework:** Metasploit post-module User-Land Persistence<br />
+**Affected systems:** Windows ( 2008 | xp | vista | 7 | 9 | 10 )<br />
+
+<br />
+
 #### DESCRIPTION
 To achieve persistence the attacker can modify SCRNSAVE.EXE value in the registry and change its data to point to any malicious file, next the attacker has to enable the screensaver on the endpoint and change screensaver timeout by modifying the registry data for 'ScreenSaveActive' and 'ScreenSaveTimeOut'. Once this is completed, anytime the user leaves their desktop unattended for the specified amount of time, the screensaver function automatically kicks in and executes the attackers malicious PE/Appl.
-#### Affected systems: Windows (2008|xp|vista|7|9|10)
 
 <br /><br /><br /><br />
-  
+
+#### STEP-BY-STEP
+
 - download metasploit post-module
 
       wget https://raw.githubusercontent.com/r00t-3xp10it/msf-auxiliarys/master/windows/hijack/SCRNSAVE_T1180_persistence.rb
@@ -57,8 +64,8 @@ To achieve persistence the attacker can modify SCRNSAVE.EXE value in the registr
 
 <br /><br /><br /><br />
 
-  ############################ TEST POST-MODULE ##############################
-  
+#### TEST POST-MODULE
+
 #### WARNING: We need to use allways double 'backslash' when setting windows paths.
 
       Example: set APPL_PATH C:\\Users\\pedro\\Desktop\\binary.exe
