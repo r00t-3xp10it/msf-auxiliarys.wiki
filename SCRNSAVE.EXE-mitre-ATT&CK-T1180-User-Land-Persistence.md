@@ -107,10 +107,10 @@ To achieve persistence the attacker can modify SCRNSAVE.EXE value in the registr
 
 #### logon into target machine and wait 10 sec for screensave to trigger binary.exe
 
-      "My module should have 'persisted' binary.exe into screensave application".
-      That will execute the binary.exe everytime target user leaves their desktop unattended
-      for the specified amount of time (10 sec aprox) the screensaver function automatically
-      kicks in and executes our binary.exe (proving that this module can persiste payloads).
+    "My module should have 'persisted' binary.exe into screensave application".
+    That will execute the binary.exe everytime target user leaves their desktop unattended
+    for the specified amount of time (10 sec aprox) the screensaver function automatically
+    kicks in and executes our binary.exe (proving that this module can persiste payloads).
 
 <br />
 
