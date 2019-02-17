@@ -41,9 +41,9 @@
 
 <br /><br /><br />
 
-  ################################### TEST POST-MODULE ###################################
+  ############################ TEST POST-MODULE #############################
   
-## WARNING: We need to use allways double 'backslash' when setting windows paths.
+#### WARNING: We need to use allways double 'backslash' when setting windows paths.
 
       Example: set APPL_PATH C:\\Users\\pedro\\Desktop\\binary.exe
 
