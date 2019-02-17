@@ -1,6 +1,4 @@
-## SCRNSAVE.EXE mitre ATT&CK T1180 User-Land Persistence
-
-<br /><br />
+<br />
   
 - download metasploit post-module
 
