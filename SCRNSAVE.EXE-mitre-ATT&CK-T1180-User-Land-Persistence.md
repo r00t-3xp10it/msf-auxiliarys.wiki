@@ -122,6 +122,8 @@ To achieve persistence the attacker can modify SCRNSAVE.EXE value in the registr
 
 #### WARNING: the target needs to reboot system for changes take effect ..
 
+    The created revert.rc script will not logoff/restart target machine.
+
 <br /><br /><br /><br />
 
 #### Module working
