@@ -141,6 +141,7 @@ To achieve persistence the attacker can modify SCRNSAVE.EXE value in the registr
 - [https://github.com/r00t-3xp10it/msf-auxiliarys](https://github.com/r00t-3xp10it/msf-auxiliarys)
 - [https://ired.team/offensive-security/t1180-screensaver-hijack](https://ired.team/offensive-security/t1180-screensaver-hijack)
 - [https://www.howtogeek.com/225305/how-to-find-and-set-screen-savers-on-windows-10](https://www.howtogeek.com/225305/how-to-find-and-set-screen-savers-on-windows-10/)
+- [Report module bugs/issues here](https://github.com/r00t-3xp10it/msf-auxiliarys/issues)
 
 <br />
 
