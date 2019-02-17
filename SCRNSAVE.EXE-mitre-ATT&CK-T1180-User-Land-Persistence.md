@@ -133,4 +133,10 @@ To achieve persistence the attacker can modify SCRNSAVE.EXE value in the registr
 
 <br />
 
+## Special Thanks:
+
+- To my geek wife 'shantydamayanti' (testing/debugging module)
+
+<br />
+
 ## Suspicious-Shell-Activity redteam @2019
