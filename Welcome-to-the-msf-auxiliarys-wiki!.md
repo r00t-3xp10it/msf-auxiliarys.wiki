@@ -20,9 +20,8 @@
 
 # reload metasploit database (optional)
     1º - service postgresql start
-    2º - msfdb delete
-    3º - msfdb init
-    4º - msfconsole -x 'reload_all'
+    2º - msfdb reinit
+    3º - msfconsole -x 'db_status;reload_all;exit -y'
 
 # Metasploit db upload path (kali)
     /usr/share/metasploit-framework/modules/post/windows/[???]/[module_name].rb
@@ -40,7 +39,6 @@
     7º - msf post(NO-IP_service_backdoor) > exploit
 
 # class constant error
-![metasploit class error](http://4.1m.yt/UbwrFqk.png)
 
     This is the common error ppl might encounter with. nothing wrong with module.
     The reason its because you are using an old version of metasploit, So replace
@@ -51,12 +49,5 @@
 [If you are facing any bugs, please describe it here](https://github.com/r00t-3xp10it/msf-auxiliarys/issues)
 
 <br /><br />
-# Some Screenshots 
-![wifi_dump.rb](http://3.1m.yt/PS5VWD.png)
-
-![wifi_dump.rb](http://2.1m.yt/1Dic4st.jpg)
-
-![deploy_service_payload.rb](http://2.1m.yt/qEnuG4u.jpg)
-
 
 _EOF
