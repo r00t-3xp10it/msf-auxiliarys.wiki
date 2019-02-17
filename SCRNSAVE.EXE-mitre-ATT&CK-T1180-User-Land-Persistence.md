@@ -23,6 +23,8 @@
 
       sudo msfdb reinit
 
+**WARNING: Do not enter username and password if asked** (metasploit will use default credentials)
+
 <br />
   
 - reload SCRNSAVE_T1180_persistence into msfdb
