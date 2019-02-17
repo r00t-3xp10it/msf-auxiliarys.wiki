@@ -41,7 +41,7 @@
 
 <br /><br /><br />
 
-  ############################ TEST POST-MODULE #############################
+  ############################ TEST POST-MODULE ##############################
   
 #### WARNING: We need to use allways double 'backslash' when setting windows paths.
 
@@ -63,7 +63,7 @@
   
 <br />
 
-## WARNING: Target system needs to reboot for the changes take effect ..
+#### WARNING: Target system needs to reboot for the changes take effect ..
 
       My module should logoff target system, at that time we will lost our meterpreter session.
 
