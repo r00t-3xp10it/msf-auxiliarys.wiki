@@ -2,6 +2,7 @@
 
 #### DESCRIPTION
 To achieve persistence the attacker can modify SCRNSAVE.EXE value in the registry and change its data to point to any malicious file, next the attacker has to enable the screensaver on the endpoint and change screensaver timeout by modifying the registry data for 'ScreenSaveActive' and 'ScreenSaveTimeOut'. Once this is completed, anytime the user leaves their desktop unattended for the specified amount of time, the screensaver function automatically kicks in and executes the attackers malicious PE/Appl.
+#### Affected systems: Windows (2008|xp|vista|7|9|10)
 
 <br /><br /><br /><br />
   
