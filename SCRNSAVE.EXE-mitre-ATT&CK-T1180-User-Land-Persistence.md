@@ -103,5 +103,13 @@
 
 #### WARNING: the target needs to reboot system for changes take effect ..
 
+<br /><br /><br /><br />
 
-# _EOF
+#### Module working
+![pic](http://i68.tinypic.com/11mcfhw.png)
+
+#### revert target registry to default values before the hack
+
+![pic](http://i68.tinypic.com/2dtoyz9.jpg)
+
+## Suspicious-Shell-Activity redteam @2019
