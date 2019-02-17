@@ -5,10 +5,9 @@
     writen by me to be of assistence in post-exploitation common tasks.
 
 # Post-Module Limitations
-    1º - It only runs againts microsoft windows systems
-    2º - Its a post-exploitation module (it requires one open session)
-    3º - It only runs in meterpreter sessions (does not run in shell sessions)
-    4º - Some of the modules need elevated privileges to run (nt authority/system)
+    1º - Its a post-exploitation module (it requires one open session)
+    2º - It only runs in meterpreter sessions (does not run in shell sessions)
+    3º - Some of the modules need elevated privileges to run (nt authority/system)
          'Privileged'  => 'true' # requires elevated privileges to run
 
 # How to install them
@@ -18,7 +17,7 @@
     4º - reload metasploit database (msf > reload_all)
          'reload its only needed the first time we port the module'
 
-# reload metasploit database (optional)
+# reload metasploit database
     1º - service postgresql start
     2º - msfdb reinit
     3º - msfconsole -x 'db_status;reload_all;exit -y'
