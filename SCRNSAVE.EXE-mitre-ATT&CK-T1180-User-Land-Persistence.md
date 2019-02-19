@@ -120,6 +120,17 @@ To achieve persistence the attacker can modify SCRNSAVE.EXE value in the registr
 
     The created revert.rc script will not logoff/restart target machine.
 
+<br />
+
+#### FINAL NOTES:
+
+      Since we are 'replacing' the target system 'default' screensaver image (.src)
+      That means that everytime our payload gets executed, the screen will be black,
+      because the screensave application runs our binary.exe insted of screen-pic.src
+
+      "Execute in a meterpreter prompt [ meterpreter > exit ] to exit 'black' wallpaper"
+
+
 <br /><br /><br /><br />
 
 #### Module working
